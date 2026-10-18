@@ -1,6 +1,6 @@
 # DuplicateHiderNG
 
-[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/DuplicateHiderNG?style=flat-square)](https://github.com/gOOvER/DuplicateHiderNG/releases)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/gOOvER/Playnite-DuplicateHiderNG?style=flat-square)](https://github.com/gOOvER/Playnite-DuplicateHiderNG/releases)
 [![Website](https://img.shields.io/badge/playnite.goover.dev-Showcase%20%26%20Downloads-ea8024?style=flat-square&logo=googlechrome&logoColor=white)](https://playnite.goover.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-F16061?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/goover)
@@ -195,7 +195,7 @@ to the resource dictionary, a Theme can also specify the maximum number of icons
 
 ### Showcase Themes
 
-- **[Penumbra Themes Suite](https://github.com/gOOvER/Penumbra-Themes)**: Full, premium native integration for Penumbra Dawn (Desktop), Penumbra Night (Desktop), and Penumbra Blur (Fullscreen) featuring animated source selectors, custom badges, and frosted glass pill containers.
+- **[Penumbra Themes Suite](https://github.com/gOOvER/Playnite-Penumbra-Themes)**: Full, premium native integration for Penumbra Dawn (Desktop), Penumbra Night (Desktop), and Penumbra Blur (Fullscreen) featuring animated source selectors, custom badges, and frosted glass pill containers.
 - **Classic Themes**: Legacy showcase themes ([Night](https://github.com/felixkmh/DH_Themes/tree/main/source/Night)).
 
 Preview:
