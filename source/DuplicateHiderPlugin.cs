@@ -1,4 +1,4 @@
-﻿using DuplicateHider.Cache;
+using DuplicateHider.Cache;
 using DuplicateHider.Controls;
 using Newtonsoft.Json;
 using Playnite.SDK;

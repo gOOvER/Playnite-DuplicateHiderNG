@@ -1,4 +1,4 @@
-﻿using DuplicateHider.Data;
+using DuplicateHider.Data;
 using DuplicateHider.Models;
 using DuplicateHider.ViewModels;
 using Newtonsoft.Json;
