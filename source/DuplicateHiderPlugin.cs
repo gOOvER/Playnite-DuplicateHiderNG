@@ -676,7 +676,7 @@ namespace DuplicateHider
         {
             try
             {
-                await Settings_OnSettingsChangedAsync(oldSettings, newSettings).ConfigureAwait(false);
+                await Settings_OnSettingsChangedAsync(oldSettings, newSettings);
             }
             catch (Exception ex)
             {
@@ -688,6 +688,7 @@ namespace DuplicateHider
         {
             NameFilters = null;
             GameFilters = null;
+            InvalidatePriorityTagSets();
             if (newSettings.UpdateAutomatically)
             {
                 var selected = PlayniteApi.MainView.SelectedGames.ToList();
@@ -975,7 +976,13 @@ namespace DuplicateHider
 
         public override UserControl GetSettingsView(bool firstRunSettings)
         {
-            Settings.PriorityProperties?.AsParallel().ForEach(p => p.Update(PlayniteApi));
+            if (Settings.PriorityProperties != null)
+            {
+                foreach (var p in Settings.PriorityProperties)
+                {
+                    p.Update(PlayniteApi);
+                }
+            }
             SettingsView = new DuplicateHiderSettingsView();
             return SettingsView;
         }
@@ -1037,7 +1044,7 @@ namespace DuplicateHider
                                 }
                             } else if (Path.GetExtension(path).EndsWith(".csv", StringComparison.InvariantCultureIgnoreCase))
                             {
-                                var maxCopies = export.Values.Max(v => v.Count());
+                                var maxCopies = export.Count > 0 ? export.Values.Max(v => v.Count()) : 0;
                                 using (var file = File.CreateText(path))
                                 {
                                     file.Write("Normalized Name;");
@@ -1575,6 +1582,7 @@ namespace DuplicateHider
                 } else
                 {
                     game.TagIds = new List<Guid> { tagId };
+                    return true;
                 }
             }
             return false;
@@ -1658,10 +1666,11 @@ namespace DuplicateHider
                 {
                     if (PlayniteApi.Database.Games.Get(copies[i]) is Game copy)
                     {
-                        if (copy.Hidden != hidden)
+                        bool shouldHide = hidden && !(settings.NeverHideInstalled && copy.IsInstalled);
+                        if (copy.Hidden != shouldHide)
                         {
-                            copy.Hidden = hidden;
-                            if (hidden)
+                            copy.Hidden = shouldHide;
+                            if (shouldHide)
                             {
                                 AddTag(copy, settings.HiddenTagId);
                             } else

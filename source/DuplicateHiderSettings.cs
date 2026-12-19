@@ -408,6 +408,8 @@ namespace DuplicateHider
                 SortCustomGroupsByName = savedSettings.SortCustomGroupsByName;
                 HiddenTagId = savedSettings.HiddenTagId;
                 RevealedTagId = savedSettings.RevealedTagId;
+                HighPrioTagId = savedSettings.HighPrioTagId;
+                LowPrioTagId = savedSettings.LowPrioTagId;
                 DefaultEnabledFields = savedSettings.DefaultEnabledFields;
                 PreferNewerGame = savedSettings.PreferNewerGame;
                 PriorityProperties = savedSettings.PriorityProperties;

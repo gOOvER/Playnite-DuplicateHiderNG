@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Unreleased]
+
+### Fixed
+- **Settings UI Deadlock**: Removed `.AsParallel()` in `GetSettingsView` where worker threads synchronously called `Dispatcher.Invoke` inside `PriorityProperty.Update()`.
+- **Cross-Thread WPF Crash on Settings Change**: Kept UI synchronization context in `Settings_OnSettingsChanged` (removed `.ConfigureAwait(false)`) and called `InvalidatePriorityTagSets()` so priority tag edits take effect immediately without restarting Playnite.
+- **`NeverHideInstalled` Behavior**: Protected installed copies from being hidden inside `SetDuplicateState` instead of hiding them when another copy ranked higher.
+- **Startup Tag Persistence & `AddTag` Return Value**: Restored `HighPrioTagId` and `LowPrioTagId` on settings load and fixed `AddTag()` returning `false` when initializing a game's first tag list.
+- **CSV Export Empty Index Crash**: Guarded `export.Values.Max()` when there are zero duplicate groups.
+
 ## [1.0.0] - 2026-10-03
 
 ### Added
