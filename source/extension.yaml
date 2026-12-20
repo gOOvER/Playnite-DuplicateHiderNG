@@ -1,5 +1,5 @@
 Id: goover_DuplicateHiderNG_Plugin
-Name: DuplicateHiderNG
+Name: DuplicateHider Reforged
 Author: gOOvER
 Version: 1.0.1
 Module: DuplicateHider.dll
@@ -7,8 +7,8 @@ Type: GenericPlugin
 Icon: icon.png
 Links:
   - Name: Website
-    Url: https://playnite.goover.dev
+    Url: https://niteforge.dev
   - Name: GitHub
-    Url: https://github.com/gOOvER/Playnite-DuplicateHiderNG
+    Url: https://github.com/NiteForge/DuplicateHider
   - Name: Ko-fi
     Url: https://ko-fi.com/goover

@@ -1,12 +1,12 @@
 AddonId: goover_DuplicateHiderNG_Plugin
 Type: Generic
-Name: DuplicateHiderNG
+Name: DuplicateHider Reforged
 Author: gOOvER
 ShortDescription: Hides duplicate game copies based on configurable source priority.
-InstallerManifestUrl: https://raw.githubusercontent.com/gOOvER/Playnite-DuplicateHiderNG/master/InstallerManifest/goover_DuplicateHiderNG_Plugin.yaml
-SourceUrl: https://github.com/gOOvER/Playnite-DuplicateHiderNG
+InstallerManifestUrl: https://raw.githubusercontent.com/NiteForge/DuplicateHider/master/InstallerManifest/goover_DuplicateHiderNG_Plugin.yaml
+SourceUrl: https://github.com/NiteForge/DuplicateHider
 Description: |-
-  DuplicateHiderNG automatically hides duplicate copies of games across multiple digital distribution platforms (Steam, GOG, Epic, Amazon, RSI, etc.) based on configurable source priorities.
+  DuplicateHider Reforged automatically hides duplicate copies of games across multiple digital distribution platforms (Steam, GOG, Epic, Amazon, RSI, etc.) based on configurable source priorities.
 
   Key Features:
   - Seamless migration from legacy felixkmh DuplicateHider (preserves existing configurations, custom groups, rules, and priorities).
@@ -21,7 +21,7 @@ Tags:
   - duplicates
   - library
 Links:
-  Website: https://playnite.goover.dev
-  GitHub: https://github.com/gOOvER/Playnite-DuplicateHiderNG
+  Website: https://niteforge.dev
+  GitHub: https://github.com/NiteForge/DuplicateHider
   Ko-fi: https://ko-fi.com/goover
-IconUrl: https://raw.githubusercontent.com/gOOvER/Playnite-DuplicateHiderNG/master/source/icon.png
+IconUrl: https://raw.githubusercontent.com/NiteForge/DuplicateHider/master/source/icon.png
