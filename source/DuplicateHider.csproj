@@ -58,7 +58,7 @@
     <PackageReference Include="gong-wpf-dragdrop" Version="4.0.0" />
     <!-- Playnite liefert diese Assemblies selbst mit → ExcludeAssets="runtime"
          verhindert, dass sie in den Plugin-Output kopiert werden (dev guide). -->
-    <PackageReference Include="Newtonsoft.Json" Version="10.0.3">
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1">
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
     <PackageReference Include="PlayniteSDK" Version="6.18.0">
